@@ -2,23 +2,23 @@
 # Food Delivery Data Analysis Dashboard
 
 ## Project Overview
-This project analyzes food delivery business performance using Power BI.
+This project analyzes food delivery business performance using Advanced Excel.
 
 ## Tools Used
-- Power BI
 - Microsoft Excel
 - Power Query
-- DAX
-
+- Pivot Charts
+- Data Validations
 ## Key Analysis
 - Total Orders
 - Revenue Analysis
-- Delivery Performance
-- Customer Analysis
+- Monthly Sales Analysis
+- Top 10 Resturants
 - Business Trends
 
 ## Dashboard Preview
-Add your dashboard screenshot here.
+<img width="1185" height="620" alt="image" src="https://github.com/user-attachments/assets/41b66ad9-a521-4543-bf2c-949339a1943e" />
+
 
 ## Key Learnings
 - Data cleaning
